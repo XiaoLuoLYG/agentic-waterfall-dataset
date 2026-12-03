@@ -2,13 +2,14 @@
 
 Waterfall Dataset records 50 simulated users browsing a feed. Each trajectory follows one user as they see cards, open items, and revise requests. We evaluate recommendations at 300 points along those trajectories.
 
-[📄 Paper (arXiv)](https://arxiv.org/abs/2611.34407) · [💻 Code & demo](https://github.com/XiaoLuoLYG/Agentic-Waterfall) · [🏆 Leaderboard](https://xiaoluolyg.github.io/agentic-waterfall-dataset/) · [🗂️ Data card](dataset/docs/dataset-card.md) · [📚 Citation](#citation) · [⚖️ License](LICENSE)
+[📄 Paper (arXiv)](https://arxiv.org/abs/2611.34407) · [💻 Code & demo](https://github.com/XiaoLuoLYG/Agentic-Waterfall) · [🏆 Leaderboard](https://xiaoluolyg.github.io/agentic-waterfall-dataset/) · [🤗 Hugging Face](https://huggingface.co/datasets/XiaoLuoLYG/agentic-waterfall-dataset) · [👾 ModelScope](https://modelscope.cn/datasets/XiaoLuoLYG/agentic-waterfall-dataset) · [🗂️ Data card](dataset/docs/dataset-card.md) · [📚 Citation](#citation) · [⚖️ License](LICENSE)
 
 ![How the Waterfall Dataset freezes a browsing history and scores the cards returned at each checkpoint.](dataset/docs/images/waterfall-dataset.png)
 
 ## 📦 Get the data
 
 - **[Waterfall Dataset v1 · 99.9 MB ZIP](https://github.com/XiaoLuoLYG/agentic-waterfall-dataset/releases/download/waterfall-dataset-v1/waterfall-dataset-v1-full.zip)** contains the full trajectories, frozen catalogs, saved rankings, and model judgments. [Files & checksums](dataset/releases/waterfall-dataset-v1/README.md).
+- **Online preview & mirrors**: Browse subsets or load Parquet tables directly on **[Hugging Face](https://huggingface.co/datasets/XiaoLuoLYG/agentic-waterfall-dataset)** ([HF Leaderboard](https://huggingface.co/spaces/XiaoLuoLYG/agentic-waterfall-leaderboard)) and **[ModelScope](https://modelscope.cn/datasets/XiaoLuoLYG/agentic-waterfall-dataset)** ([ModelScope Leaderboard](https://modelscope.cn/studios/XiaoLuoLYG/agentic-waterfall-leaderboard)).
 - **[Public benchmark downloads](dataset/docs/public-benchmarks.md)** provides the exact versions and download commands for AgentRecBench, KuaiRand-1K, KuaiRec, ClawRec-SimBench, and MIND-small. Download these separately from their source providers.
 
 | Trajectories | Evaluation checkpoints | Content cards | Card exposures | User instructions |
